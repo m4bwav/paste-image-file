@@ -19,6 +19,8 @@ Images are named `clipboard_yyyyMMdd_HHmmss.png`, text `clipboard_yyyyMMdd_HHmms
 
 ## Install
 
+New to this? Start with [Getting started](https://github.com/m4bwav/paste-image-file/wiki/Getting-Started): it checks your Windows and PowerShell and walks through each step.
+
 1. Download or clone this repository anywhere.
 2. In PowerShell, from the repository folder:
 
