@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 
 - Windows 10 version 1809 or later, or Windows 11.
@@ -35,7 +33,7 @@ Nothing to do: the menu runs the installed copy in `%LOCALAPPDATA%\paste-image-f
 .\src\Install-PasteImageMenu.ps1 -Uninstall
 ```
 
-This removes both registry keys under `HKCU\Software\Classes\Directory` (see [[How it works]]) and `%LOCALAPPDATA%\paste-image-file`. The installer wrote nothing else.
+This removes both registry keys under `HKCU\Software\Classes\Directory` (see [How it works](How-it-works)) and `%LOCALAPPDATA%\paste-image-file`. The installer wrote nothing else.
 
 ## Install for every user
 

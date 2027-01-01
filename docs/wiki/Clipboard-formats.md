@@ -1,5 +1,3 @@
-# Clipboard formats
-
 The Windows clipboard holds one item in several formats at once; each program decides which to offer. The script reads them in this order and uses the first one it finds.
 
 | Order | Format | Who writes it | What is saved |
