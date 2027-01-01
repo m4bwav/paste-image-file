@@ -1,5 +1,3 @@
-# Usage
-
 ## From Explorer
 
 1. Copy an image: right-click it in a browser and choose **Copy image**, take a screenshot with Win+Shift+S, or copy from any image program.

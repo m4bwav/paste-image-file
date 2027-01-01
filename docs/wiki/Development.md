@@ -1,5 +1,3 @@
-# Development
-
 ## Layout
 
 ```
@@ -23,6 +21,7 @@ ai-docs/                         log and handoff for AI-assisted sessions
 | `tests/Test-Static.ps1` | every `.ps1` is ASCII and parses; PSScriptAnalyzer errors when installed |
 | `tests/Test-Installer.ps1` | labels, `%1.`/`%V.` arguments, `conhost --headless`, STA, icon, idempotent reinstall, uninstall, and that the registered command really saves a file. Uses a scratch key `HKCU:\Software\paste-image-file-test` via `-RegistryBase`, so your real menu is untouched |
 | `tests/Test-SaveClipboardImage.ps1` | PNG stream, bitmap, HTML `data:` and `http` images, refused `file:` URLs, text-only clipboard, every output format, upper-case and missing extensions, unsupported extension, no overwrite, spaces and brackets in folders, JPEG transparency to white, MTA PowerShell 7 relaunch |
+| `tests/Test-SaveClipboardText.ps1` | text with non-ASCII letters saved exactly as UTF-8 without a byte order mark, no overwrite, other and missing extensions, a folder as the target, an image-only clipboard refused |
 
 The clipboard tests **replace your clipboard**. Each exit code is its failure count.
 

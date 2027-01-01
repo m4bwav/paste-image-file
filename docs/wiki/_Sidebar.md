@@ -1,9 +1,10 @@
-**[[Home]]**
+**[Home](Home)**
 
-- [[Installation]]
-- [[Usage]]
-- [[Clipboard formats]]
-- [[How it works]]
-- [[Troubleshooting]]
-- [[FAQ]]
-- [[Development]]
+- [Getting started](Getting-Started)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Clipboard formats](Clipboard-formats)
+- [How it works](How-it-works)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+- [Development](Development)
